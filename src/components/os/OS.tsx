@@ -87,14 +87,6 @@ const OS = () => {
   return (
     <div className="relative h-screen w-screen overflow-hidden">
       <MenuBar onBellClick={() => setShowBell((v) => !v)} />
-
-      {showWelcome && (
-        <Notification
-          title="Welcome to MA/OS"
-          body="A different way to explore my profile — open the apps in the dock to look around."
-          onDismiss={() => setShowWelcome(false)}
-        />
-      )}
       {showBell && (
         <Notification
           title="Notifications"
