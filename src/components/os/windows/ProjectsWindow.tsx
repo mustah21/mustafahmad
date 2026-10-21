@@ -1,11 +1,5 @@
 const projects = [
-  {
-    title: "Bookish.fi",
-    sub: "Book management app",
-    desc: "Full-stack web app for managing and tracking books. Built with agile methodology, UI/UX designed in Figma.",
-    tech: ["React", "Node.js", "Express", "MongoDB"],
-    github: "https://github.com/mustah21/bookish-checking",
-  },
+
   {
     title: "Cafeteria rush-hour sim",
     sub: "Event-driven simulator",
@@ -20,6 +14,43 @@ const projects = [
     tech: ["TypeScript", "React", "Spring Boot", "Postgres"],
     github: "https://github.com/mustah21/personalized-study-planner",
   },
+
+{
+  title: "Financial Model",
+  sub: "Fine-tuned Qwen 1.5B with RAG",
+  desc: "Fine-tuned a Qwen language model with a RAG pipeline for financial data retrieval and editing.",
+  tech: [
+    "PyTorch",
+    "Transformers",
+    "PEFT",
+    "Sentence Transformers",
+    "FAISS",
+    "ChromaDB"
+  ],
+  github: "https://github.com/mustah21/slm-finance",
+},
+{
+  title: "AWS Order Processor",
+  sub: "Event-driven order processing system on AWS",
+  desc: "Built a serverless order processing system using AWS Lambda, SQS, and SNS, with MariaDB for persistent storage and a dead-letter queue for reliable failure handling.",
+  tech: [
+    "AWS Lambda",
+    "Amazon SQS",
+    "Amazon SNS",
+    "API Gateway",
+  ],
+  github: "https://github.com/mustah21/aws-order-processor",
+},
+
+
+  {
+    title: "Bookish.fi",
+    sub: "Book management app",
+    desc: "Full-stack web app for managing and tracking books. Built with agile methodology, UI/UX designed in Figma.",
+    tech: ["React", "Node.js", "Express", "MongoDB"],
+    github: "https://github.com/mustah21/bookish-checking",
+  },
+
 ];
 
 const ProjectsWindow = () => {
