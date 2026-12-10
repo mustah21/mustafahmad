@@ -7,6 +7,13 @@ const projects = [
     tech: ["Java", "JavaFX", "OOP", "Design patterns"],
     github: "https://github.com/mustah21/Java-simulator-project",
   },
+{
+  title: "Android App DailyOk",
+  sub: "Android app built with Jetpack Compose",
+  desc: "Safety app for older people living alone. It detects missed daily activity and escalates through a prompt, an alarm and an SMS with a location link to family, with medication reminders included.",
+  tech: ["Kotlin", "Jetpack Compose", "Room", "DataStore", "WorkManager", "MVVM"],
+  github: "https://github.com/mustah21/android-app-dailyOk",
+},
   {
     title: "Study planner",
     sub: "AI-assisted student planning app",
